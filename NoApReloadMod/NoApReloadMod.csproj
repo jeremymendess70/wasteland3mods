@@ -1,0 +1,33 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>NoApReloadMod</AssemblyName>
+    <RootNamespace>NoApReloadMod</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="BepInEx.Analyzers" Version="1.0.8" PrivateAssets="all" />
+    <PackageReference Include="HarmonyX" Version="2.10.1" />
+  </ItemGroup>
+
+  <!--
+    IMPORTANT:
+    Tu dois référencer les DLL de BepInEx + interop du jeu localement.
+    Exemple (à adapter):
+    <ItemGroup>
+      <Reference Include="BepInEx.Core">
+        <HintPath>..\..\Wasteland3\BepInEx\core\BepInEx.Core.dll</HintPath>
+      </Reference>
+      <Reference Include="BepInEx.Unity.IL2CPP">
+        <HintPath>..\..\Wasteland3\BepInEx\core\BepInEx.Unity.IL2CPP.dll</HintPath>
+      </Reference>
+      <Reference Include="Assembly-CSharp">
+        <HintPath>..\..\Wasteland3\BepInEx\interop\Assembly-CSharp.dll</HintPath>
+      </Reference>
+    </ItemGroup>
+  -->
+
+</Project>
